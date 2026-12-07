@@ -1,0 +1,9 @@
+My Reflection: Learning HTML
+
+During this week, I learned that HTML is the foundation of every website. It uses tags to define the structure and content of a webpage. I practiced the HTML5 document structure, text formatting, links, images, lists, tables, forms and semantic tags, and I combined all of them in a mini portfolio project.
+
+The most challenging topic for me was working with file paths for images and links. My photo did not appear at first because the image file was not in the same folder as the HTML file, and the file name did not match. Fixing this taught me how important correct file names and folder structure are.
+
+I enjoyed creating forms and semantic HTML the most. Forms helped me understand how websites collect information from users, and semantic tags like header, nav, main, section, article and footer made my code cleaner and easier to understand.
+
+HTML will help me a lot in learning web development. It is the base on which CSS and JavaScript work, so a strong understanding of it will make learning styling and interactivity easier. It will also support my goal of becoming a software developer and building complete applications in the future.
